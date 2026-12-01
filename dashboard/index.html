@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar v3 — every protocol, one implied value</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="kicker">TOKEN RADAR · v3 · make.fun bounty token-radar-01</p>
+    <h1>Every protocol, one implied value.</h1>
+    <p class="sub">758 protocols from the sealed DeFiLlama snapshot (14 Nov 2026). A robust ridge model
+    fitted on the 128 that already trade predicts what each pre-token protocol&rsquo;s token would be
+    worth — then the board ranks them, and each one gets a costed farm plan.</p>
+    <p class="meta" id="metaLine"></p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="strip" id="summaryStrip" aria-label="Summary"></section>
+
+  <section class="panel" id="farmPanel">
+    <h2>Top farm picks <span class="tag">genuine pre-token only</span></h2>
+    <p class="hint">A protocol is FARM when it records no token, passes the house watchlist rule
+    (not a bridge, CEX, wrapped or staked product), and the model values its token at $25M or more.
+    These are the only rows worth farming first.</p>
+    <div id="farmList"></div>
+  </section>
+
+  <section class="panel" id="boardPanel">
+    <h2>The board <span class="tag">all 758, ranked by implied value</span></h2>
+    <div class="controls">
+      <input id="q" type="search" placeholder="Search name, slug or category…" aria-label="Search">
+      <select id="verdictFilter" aria-label="Verdict filter">
+        <option value="">All verdicts</option>
+        <option value="FARM">FARM</option>
+        <option value="THIN">THIN</option>
+        <option value="SKIP">SKIP</option>
+        <option value="LAUNCHED">LAUNCHED</option>
+      </select>
+      <select id="sortSel" aria-label="Sort">
+        <option value="rank">Sort: rank (implied value)</option>
+        <option value="tvl">Sort: TVL</option>
+        <option value="fees">Sort: 30d fees</option>
+        <option value="name">Sort: name</option>
+      </select>
+      <label class="chk"><input type="checkbox" id="preOnly"> pre-token only</label>
+    </div>
+    <p class="count" id="rowCount"></p>
+    <div class="tableWrap">
+      <table id="boardTable">
+        <thead><tr>
+          <th>#</th><th>Protocol</th><th>Category</th><th>Chains</th>
+          <th class="num">TVL</th><th class="num">Implied value</th>
+          <th class="num">90% band</th><th>Verdict</th><th class="num">30d fees</th>
+        </tr></thead>
+        <tbody id="boardBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="panel" id="detailPanel" hidden>
+    <h2 id="detailTitle">Protocol detail</h2>
+    <div id="detailBody"></div>
+    <button id="detailClose" type="button">Back to the board</button>
+  </section>
+
+  <section class="panel" id="moversPanel">
+    <h2>Top movers <span class="tag">fees are growing fastest here</span></h2>
+    <p class="hint">Ranked by 30-day fee growth (DeFiLlama, 1 Dec 2026). A protocol whose fees are
+    compounding is the one whose token, if it launches, has real revenue behind it.</p>
+    <div id="moversList"></div>
+  </section>
+
+  <section class="panel" id="catPanel">
+    <h2>Breakdown by category</h2>
+    <div id="catList"></div>
+  </section>
+
+  <section class="panel" id="methodPanel">
+    <h2>Method &amp; validation</h2>
+    <div id="methodBody"></div>
+  </section>
+
+  <section class="panel integrity" id="integrityPanel">
+    <h2>Integrity strip — read this before you farm</h2>
+    <div id="integrityBody"></div>
+  </section>
+
+  <footer><p>Token Radar v3 · built for the make.fun token-radar-01 bounty · snapshot 14 Nov 2026,
+  enrichment fetched 1 Dec 2026 · no entry here is a promise that a token will launch or pay.</p></footer>
+</main>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
