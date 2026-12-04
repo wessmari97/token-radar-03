@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar v3 — 758 protocols ranked by implied value, with the working shown</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div class="logo">◉</div>
+    <div>
+      <h1>Token Radar <span class="v3">v3</span></h1>
+      <p class="tag">Every pre-token protocol, ranked by what its token would be worth — <b>with the working shown</b>: the score's two halves, the reason for every verdict, and what could prove each one wrong.</p>
+    </div>
+  </div>
+  <div class="integrity" id="integrity"></div>
+</header>
+
+<section class="validation" id="validation"></section>
+<section class="stats" id="stats"></section>
+
+<section class="controls" id="controls">
+  <div class="tabs" role="tablist">
+    <button id="tab-launch" class="tab on" type="button">Launch Potential</button>
+    <button id="tab-eff" class="tab" type="button">Farm Efficiency</button>
+  </div>
+  <input id="q" type="search" placeholder="Search a protocol…" aria-label="Search protocols">
+  <select id="view" aria-label="View">
+    <option value="pretoken">Pre-token candidates</option>
+    <option value="allpretoken">All pre-token (incl. excluded)</option>
+    <option value="all">All 758 protocols</option>
+    <option value="launched">Token already trades</option>
+  </select>
+  <select id="verdict" aria-label="Verdict">
+    <option value="">All verdicts</option>
+    <option value="FARM">FARM</option>
+    <option value="WATCH">WATCH</option>
+    <option value="SKIP">SKIP</option>
+    <option value="LAUNCHED">LAUNCHED</option>
+  </select>
+  <select id="cat" aria-label="Category"><option value="">All categories</option></select>
+</section>
+
+<main id="board-main">
+  <div class="board-wrap">
+    <table id="board">
+      <thead id="board-head"></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <p class="count" id="count"></p>
+  </div>
+</main>
+
+<section id="detail" class="page" hidden></section>
+<section id="farm" class="page" hidden></section>
+<section id="compare" class="page" hidden></section>
+
+<section class="method" id="method">
+  <h2>How the numbers are made — and how they were tested</h2>
+  <div class="method-grid" id="method-grid"></div>
+  <p class="fine" id="fine"></p>
+</section>
+
+<footer>
+  <p>Token Radar v3 — built for the token-radar-01 bounty on make.fun. Data: DeFiLlama snapshot (date in the integrity strip above). Implied values are this radar's own estimates, never make.fun's. Not financial advice.</p>
+</footer>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

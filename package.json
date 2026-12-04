@@ -1,0 +1,1 @@
+{"name":"token-radar-03","private":true,"scripts":{"build":"mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts --input ../tokenradar-kit/token-radar-01-kit/input/snapshot.json","check":"node --experimental-strip-types --check main.ts"},"type":"module","version":"3.0.0"}
