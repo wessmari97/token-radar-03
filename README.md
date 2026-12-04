@@ -1,5 +1,11 @@
 # Token Radar v3 — every pre-token protocol, ranked by what its token would be worth, with the working shown
 
+![Token Radar](https://make.fun/badge/token-radar-01.svg)
+![Rank](https://make.fun/badge/token-radar-01/wessmari97/token-radar-03/rank.svg)
+![Reward](https://make.fun/badge/token-radar-01/wessmari97/token-radar-03/reward.svg)
+
+Built for the [token-radar-01 bounty on make.fun](https://make.fun/bounty/token-radar-01) — find the protocols whose token does not exist yet, rank them by implied value, and show a reader how to farm each one.
+
 A token launch radar over a DeFiLlama snapshot: 758 protocols, a ridge value
 model fitted on the 128 that already launched, and a dashboard that shows its
 work — the score's two halves, the reason for every verdict, and what could
